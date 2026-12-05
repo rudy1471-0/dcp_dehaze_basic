@@ -1,0 +1,23 @@
+RESULT: PASS  (dehaze_pixel, 4180 vectors)
+RESULT: PASS  (dark channel, vectors/black_64x48)
+RESULT: PASS  (dark channel, vectors/white_64x48)
+RESULT: PASS  (dark channel, vectors/grey_64x48)
+RESULT: PASS  (dark channel, vectors/hgrad_64x48)
+RESULT: PASS  (dark channel, vectors/vgrad_64x48)
+RESULT: PASS  (dark channel, vectors/checker_64x48)
+RESULT: PASS  (dark channel, vectors/random_64x48)
+RESULT: PASS  (dark channel, vectors/edges_64x48)
+RESULT: PASS  (dark channel, vectors/hazy_64x48)
+RESULT: PASS  (vectors/black_64x48)
+RESULT: PASS  (vectors/white_64x48)
+RESULT: PASS  (vectors/grey_64x48)
+RESULT: PASS  (vectors/hgrad_64x48)
+RESULT: PASS  (vectors/vgrad_64x48)
+RESULT: PASS  (vectors/checker_64x48)
+RESULT: PASS  (vectors/random_64x48)
+RESULT: PASS  (vectors/edges_64x48)
+RESULT: PASS  (vectors/hazy_64x48)
+pass 1: 307200 pixels, 359178 clock cycles, A = e1e4e8
+pass 2: 307200 pixels, 359018 clock cycles, A = e1e4e8
+max pixel error = 0, mismatches = 0
+RESULT: PASS  (../vectors/hazy_640x480)
